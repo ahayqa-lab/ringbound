@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="data:," />
     <title>Ringbound</title>
-    <script type="module" crossorigin src="./assets/index-C582Q74l.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-HdH-wIB3.css">
+    <script type="module" crossorigin src="./assets/index-BQgL9zEQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CUoyjHoV.css">
   </head>
   <body>
     <main id="app">
       <canvas id="game-canvas" aria-label="Ringbound game view"></canvas>
+      <div id="fade"></div>
       <div id="floats"></div>
       <div id="hud" hidden>
         <div id="marks" hidden></div>
@@ -25,14 +26,16 @@
         </section>
         <section id="board"><p id="turn"></p><p id="objective"></p></section>
         <section id="boss" hidden><strong></strong><div class="body"><i></i></div><span></span></section>
-        <div id="deal" hidden></div>
+        <div id="news" aria-live="polite"></div>
+        <div id="found" aria-live="polite"></div>
+        <div id="numbers" hidden><b>N</b> Hidden numbers<p></p></div>
         <aside id="pack" hidden></aside>
         <div id="place"></div>
+        <svg id="turned" viewBox="-50 -50 100 100" aria-hidden="true"><circle class="back" r="47" /><g class="one"><circle r="41" /><path d="M0-49l8 8-8 8-8-8z" /></g><g class="two"><circle r="27" /><path d="M0-34l7 7-7 7-7-7z" /></g><g class="three"><circle r="13" /><path d="M0-19l6 6-6 6-6-6z" /></g><circle class="dot" r="4" /></svg>
         <div id="toast" aria-live="polite"></div>
         <div id="prompt" hidden></div>
         <div id="move" hidden></div>
-        <div id="cast" hidden><canvas id="dial" width="640" height="640" aria-label="Ring casting dial"></canvas><p></p></div>
-        <div id="keys"><b>WASD</b> move <b>Shift</b> sprint <b>Mouse</b> look <b>Wheel</b> distance <b>Left click / J</b> fast attack <b>Right click / K</b> heavy attack <b>Space</b> dodge <b>E</b> interact or end turn <b>B</b> bag <b>1-3</b> spells <b>M</b> sound <b>V</b> drawn / 3D</div>
+        <div id="keys"><b>WASD</b> move <b>Shift</b> sprint <b>Mouse</b> look <b>Wheel</b> distance <b>Left click / J</b> fast attack <b>Right click / K</b> heavy attack <b>Space</b> dodge <b>E</b> interact <b>Tab</b> map <b>B</b> bag <b>1-3</b> spells <b>M</b> sound <b>V</b> drawn / 3D</div>
       </div>
       <div id="modal" hidden></div>
     </main>
